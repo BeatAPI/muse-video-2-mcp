@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "muse-video-2": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@beatapi/muse-video-2-mcp"
+      ],
+      "env": {
+        "BEATAPI_API_KEY": "sk-your-beatapi-key"
+      }
+    }
+  }
+}

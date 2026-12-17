@@ -1,0 +1,41 @@
+{
+  "name": "@beatapi/muse-video-2-mcp",
+  "version": "0.1.0",
+  "description": "Muse Video 2 ($0.01/s, 87.5% off) & Muse Image 2 ($0.008/img) stdio MCP server via BeatAPI with zero-400 request validation, cost estimator, and Image-to-Video chaining.",
+  "license": "MIT",
+  "author": "BeatAPI",
+  "type": "module",
+  "mcpName": "io.github.BeatAPI/muse-video-2-mcp",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "muse-video-2-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "configs",
+    "server.json",
+    "assets/readme-hero.webp"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "~5.8.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BeatAPI/muse-video-2-mcp.git"
+  },
+  "homepage": "https://docs.beatapi.io/api-reference/video-api/muse-video-2",
+  "publishConfig": {
+    "access": "public"
+  }
+}

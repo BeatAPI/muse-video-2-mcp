@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.BeatAPI/muse-video-2-mcp",
+  "title": "Muse Video 2 & Muse Image 2 API on BeatAPI",
+  "description": "Generate Muse Video 2 ($0.01/s) & Muse Image 2 ($0.008/img) via BeatAPI MCP with 400 guards.",
+  "version": "0.1.0",
+  "websiteUrl": "https://docs.beatapi.io/api-reference/video-api/muse-video-2",
+  "repository": {
+    "url": "https://github.com/BeatAPI/muse-video-2-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@beatapi/muse-video-2-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "BEATAPI_API_KEY",
+          "description": "Required for paid /v1/videos/tasks, /v1/images/tasks, and /v1/tasks calls. Offline cost and request builder tools work without a key.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "BEATAPI_BASE_URL",
+          "description": "Optional API base URL override. Defaults to https://api.beatapi.io.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
