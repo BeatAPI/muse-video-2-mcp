@@ -14,10 +14,11 @@ import {
 
 const ALLOWED_DOC_HOSTS = new Set([
   'beatapi.io',
+  'www.youtube.com',
   'docs.beatapi.io',
   'cdn.beatapi.io',
   'api.beatapi.io',
-  'github.com', 'www.youtube.com',
+  'github.com',
   'www.npmjs.com',
   'registry.npmjs.org',
   'static.modelcontextprotocol.io',
@@ -35,7 +36,7 @@ function assertOnlyAllowedHttpsUrls(text, label) {
       ALLOWED_DOC_HOSTS.has(parsed.hostname),
       `${label} contains non-allowlisted host "${parsed.hostname}" in URL ${cleaned}`,
     );
-    if (parsed.hostname === 'github.com', 'www.youtube.com') {
+    if (parsed.hostname === 'github.com') {
       assert.ok(
         parsed.pathname.startsWith('/BeatAPI/'),
         `${label} github.com URL must stay under /BeatAPI/: ${cleaned}`,
