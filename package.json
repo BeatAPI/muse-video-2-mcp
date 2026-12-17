@@ -34,7 +34,7 @@
     "type": "git",
     "url": "https://github.com/BeatAPI/muse-video-2-mcp.git"
   },
-  "homepage": "https://docs.beatapi.io/api-reference/video-api/muse-video-2",
+  "homepage": "https://beatapi.io/muse-video-2-api",
   "publishConfig": {
     "access": "public"
   }

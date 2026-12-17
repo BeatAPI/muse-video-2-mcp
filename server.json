@@ -4,7 +4,7 @@
   "title": "Muse Video 2 & Muse Image 2 API on BeatAPI",
   "description": "Generate Muse Video 2 ($0.01/s) & Muse Image 2 ($0.008/img) via BeatAPI MCP with 400 guards.",
   "version": "0.1.0",
-  "websiteUrl": "https://docs.beatapi.io/api-reference/video-api/muse-video-2",
+  "websiteUrl": "https://beatapi.io/muse-video-2-api",
   "repository": {
     "url": "https://github.com/BeatAPI/muse-video-2-mcp",
     "source": "github"

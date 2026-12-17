@@ -1,4 +1,4 @@
-![Muse Video 2 & Muse Image 2 MCP Server](./assets/readme-hero.webp)
+<a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp"><img src="./assets/readme-hero.webp" width="100%" alt="Muse Video 2 & Muse Image 2 MCP Server"></a>
 
 **Watch Walkthrough (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
 
@@ -6,6 +6,8 @@
 
 Official stdio **Model Context Protocol (MCP)** server for Meta's **Muse Video 2** (`$0.01/sec`, **87.5% off / 8x cheaper** than Meta's `$0.08/sec` list rate) and **Muse Image 2** (`$0.008/image` flat) via [BeatAPI](https://beatapi.io/docs).
 
+- **Muse Video 2 API**: [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp)
+- **Muse Image 2 API**: [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp)
 - **Video API Docs**: [docs.beatapi.io/api-reference/video-api/muse-video-2](https://docs.beatapi.io/api-reference/video-api/muse-video-2)
 - **Image API Docs**: [docs.beatapi.io/api-reference/image-api/muse-image-2](https://docs.beatapi.io/api-reference/image-api/muse-image-2)
 - **Live Pricing**: [beatapi.io/pricing](https://beatapi.io/pricing)
