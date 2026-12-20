@@ -23,6 +23,8 @@ const ALLOWED_DOC_HOSTS = new Set([
   'registry.npmjs.org',
   'static.modelcontextprotocol.io',
   'glama.ai',
+  'img.shields.io',
+  'rapidapi.com',
   'nodejs.org',
 ]);
 

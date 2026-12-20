@@ -1,6 +1,6 @@
 {
   "name": "@beatapi/muse-video-2-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Muse Video 2 ($0.01/s, 87.5% off) & Muse Image 2 ($0.008/img) stdio MCP server via BeatAPI with zero-400 request validation, cost estimator, and Image-to-Video chaining.",
   "license": "MIT",
   "author": "BeatAPI",

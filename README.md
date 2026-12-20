@@ -7,7 +7,7 @@
 [![BeatAPI/muse-video-2-mcp MCP server](https://glama.ai/mcp/servers/BeatAPI/muse-video-2-mcp/badges/score.svg)](https://glama.ai/mcp/servers/BeatAPI/muse-video-2-mcp)
 [![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)
 
-Official stdio **Model Context Protocol (MCP)** server for Meta's **Muse Video 2** (`$0.01/sec`, **87.5% off / 8x cheaper** than Meta's `$0.08/sec` list rate) and **Muse Image 2** (`$0.008/image` flat) via [BeatAPI](https://docs.beatapi.io/quick-guide).
+Official stdio **Model Context Protocol (MCP)** server for Meta's **Muse Video 2** (`$0.01/sec`, **87.5% off / 8x cheaper** than Meta's `$0.08/sec` list rate) and **Muse Image 2** (`$0.008/image` flat) via [BeatAPI](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp).
 
 - **Muse Video 2 API**: [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp)
 - **Muse Image 2 API**: [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp)
