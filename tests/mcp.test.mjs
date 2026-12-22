@@ -290,7 +290,48 @@ test('server.json description <= 95 chars and metadata/README pass strict HTTPS 
   assert.ok(readme.includes('./assets/readme-hero.webp'));
   assert.ok(readme.includes('https://docs.beatapi.io/api-reference/video-api/muse-video-2'));
   assert.ok(readme.includes('https://docs.beatapi.io/api-reference/image-api/muse-image-2'));
-  assertOnlyAllowedHttpsUrls(readme, 'README.md');
+  assertReadmeLinks(readme);
   assertOnlyAllowedHttpsUrls(skill, 'SKILL.md');
   assertOnlyAllowedHttpsUrls(serverRaw, 'server.json');
+});
+
+function assertReadmeLinks(readme) {
+  // Check the source before URL extraction can truncate a quoted suffix.
+  const link = '[Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)';
+  const parts = readme.split(link);
+  assert.equal(parts.length, 2, 'Expected exactly one EP09 link in README.md (Spotify is otherwise a non-allowlisted host)');
+  assert.ok(/\\\r?\n$/.test(parts[0]) && !/^# /m.test(parts[0]), 'EP09 must follow a media row line break before the title');
+  const remaining = parts.join(' ');
+  assert.doesNotMatch(remaining, /\/\/(?:[\w-]+\.)*spotify\.com\b/i, 'Additional Spotify link: non-allowlisted host');
+  assertOnlyAllowedHttpsUrls(remaining, 'README.md');
+}
+
+test('only the exact Spotify EP09 Markdown link is allowed once in the README', () => {
+  const episode = 'https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz';
+  const link = '[Spotify · EP09](' + episode + ')';
+  const check = (line) => assertReadmeLinks('[Video](https://www.youtube.com)\\\n' + line);
+  assert.doesNotThrow(() => check(link));
+  for (const suffix of ["'", "'x", '"x', '`x', '?source=test', '/extra', '#t']) {
+    assert.throws(() => check(link.replace(')', suffix + ')')), /exactly one/);
+  }
+  for (const mark of ['.', ':', ',', ';', '.:,;', ';,.:']) {
+    assert.doesNotThrow(() => check(link + mark));
+    assert.throws(() => check(link.replace(')', mark + ')')), /exactly one/);
+  }
+  for (const invalid of [
+    '', episode, link.replace('EP09', 'EP11'), link + '\n' + link,
+    link.replace('spotify.com', 'spotify.com.example.org'),
+    link.replace('0BfkxP916YtdZ44YA953vz', '2V1xLy5Jz8kV6KP7djeA9J'),
+  ]) {
+    assert.throws(() => check(invalid), /exactly one/);
+  }
+  for (const prefix of ['!', '# Title\n', '~~~\n', '<!--\n']) {
+    assert.throws(() => check(prefix + link), /media row/);
+  }
+  assert.throws(() => check(link + '\n[extra](' + episode + '?t=1)'), /non-allowlisted host/i);
+  assert.throws(() => check(link + '\nhttps://youtu.be/hC2K2Mi1SKA'), /non-allowlisted host/i);
+  assert.throws(() => check(link + '\nhttps://github.com/not-owner/a'), /BeatAPI/);
+  for (const label of ['server.json', 'SKILL.md']) {
+    assert.throws(() => assertOnlyAllowedHttpsUrls(link, label), /non-allowlisted host/i);
+  }
 });
