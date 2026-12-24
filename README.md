@@ -19,8 +19,8 @@ Official stdio **Model Context Protocol (MCP)** server for Meta's **Muse Video 2
 
 - **Muse Video 2 API**: [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp)
 - **Muse Image 2 API**: [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp)
-- **Video API Docs**: [docs.beatapi.io/api-reference/video-api/muse-video-2](https://beatapi.io/docs/api-reference/video-api/muse-video-2)
-- **Image API Docs**: [docs.beatapi.io/api-reference/image-api/muse-image-2](https://beatapi.io/docs/api-reference/image-api/muse-image-2)
+- **Video API Docs**: [beatapi.io/docs/api-reference/video-api/muse-video-2](https://beatapi.io/docs/api-reference/video-api/muse-video-2)
+- **Image API Docs**: [beatapi.io/docs/api-reference/image-api/muse-image-2](https://beatapi.io/docs/api-reference/image-api/muse-image-2)
 - **Live Pricing**: [beatapi.io/pricing](https://beatapi.io/pricing)
 - **Create API Key**: [beatapi.io/dashboard](https://beatapi.io/dashboard)
 

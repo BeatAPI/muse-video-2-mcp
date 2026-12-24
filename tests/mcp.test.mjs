@@ -15,7 +15,6 @@ import {
 const ALLOWED_DOC_HOSTS = new Set([
   'beatapi.io',
   'www.youtube.com',
-  'docs.beatapi.io',
   'cdn.beatapi.io',
   'api.beatapi.io',
   'github.com',
