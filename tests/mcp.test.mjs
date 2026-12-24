@@ -288,8 +288,8 @@ test('server.json description <= 95 chars and metadata/README pass strict HTTPS 
   const skill = await readFile(new URL('../SKILL.md', import.meta.url), 'utf8');
   const serverRaw = await readFile(new URL('../server.json', import.meta.url), 'utf8');
   assert.ok(readme.includes('./assets/readme-hero.webp'));
-  assert.ok(readme.includes('https://docs.beatapi.io/api-reference/video-api/muse-video-2'));
-  assert.ok(readme.includes('https://docs.beatapi.io/api-reference/image-api/muse-image-2'));
+  assert.ok(readme.includes('https://beatapi.io/docs/api-reference/video-api/muse-video-2'));
+  assert.ok(readme.includes('https://beatapi.io/docs/api-reference/image-api/muse-image-2'));
   assertReadmeLinks(readme);
   assertOnlyAllowedHttpsUrls(skill, 'SKILL.md');
   assertOnlyAllowedHttpsUrls(serverRaw, 'server.json');

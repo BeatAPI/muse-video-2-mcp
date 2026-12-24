@@ -1,6 +1,6 @@
 export const OFFICIAL_URLS = {
-  museVideo2Docs: 'https://docs.beatapi.io/api-reference/video-api/muse-video-2',
-  museImage2Docs: 'https://docs.beatapi.io/api-reference/image-api/muse-image-2',
+  museVideo2Docs: 'https://beatapi.io/docs/api-reference/video-api/muse-video-2',
+  museImage2Docs: 'https://beatapi.io/docs/api-reference/image-api/muse-image-2',
   pricing: 'https://beatapi.io/pricing',
   docs: 'https://beatapi.io/docs',
   dashboard: 'https://beatapi.io/dashboard',

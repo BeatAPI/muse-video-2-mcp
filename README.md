@@ -1,6 +1,6 @@
 <a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp"><img src="./assets/readme-hero.webp" width="100%" alt="Muse Video 2 & Muse Image 2 MCP Server"></a>
 
-[**Try Muse Video 2**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp) · [Prompt gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp) · [API docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2)
+[**Try Muse Video 2**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp) · [Prompt gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp) · [API docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2)
 
 [YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\
 [vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY)\
@@ -19,8 +19,8 @@ Official stdio **Model Context Protocol (MCP)** server for Meta's **Muse Video 2
 
 - **Muse Video 2 API**: [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp)
 - **Muse Image 2 API**: [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=muse-video-2-mcp)
-- **Video API Docs**: [docs.beatapi.io/api-reference/video-api/muse-video-2](https://docs.beatapi.io/api-reference/video-api/muse-video-2)
-- **Image API Docs**: [docs.beatapi.io/api-reference/image-api/muse-image-2](https://docs.beatapi.io/api-reference/image-api/muse-image-2)
+- **Video API Docs**: [docs.beatapi.io/api-reference/video-api/muse-video-2](https://beatapi.io/docs/api-reference/video-api/muse-video-2)
+- **Image API Docs**: [docs.beatapi.io/api-reference/image-api/muse-image-2](https://beatapi.io/docs/api-reference/image-api/muse-image-2)
 - **Live Pricing**: [beatapi.io/pricing](https://beatapi.io/pricing)
 - **Create API Key**: [beatapi.io/dashboard](https://beatapi.io/dashboard)
 

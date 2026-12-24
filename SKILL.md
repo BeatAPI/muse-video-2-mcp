@@ -13,8 +13,8 @@ Use this skill to connect MCP clients (**Claude Code**, **Cursor**, **Windsurf**
 - **Refunds & cancellation**: Failed tasks normally refund the reserved credits (subject to documented moderation-fee exceptions; reconcile via `data.usage.credits_charged` and `credits_settled`; queued tasks can be cancelled via `POST /v1/tasks/{task_id}/cancel`).
 - **Official MCP Registry ID**: `io.github.BeatAPI/muse-video-2-mcp`
 - **Docs & Keys**:
-  - Video API Reference: https://docs.beatapi.io/api-reference/video-api/muse-video-2
-  - Image API Reference: https://docs.beatapi.io/api-reference/image-api/muse-image-2
+  - Video API Reference: https://beatapi.io/docs/api-reference/video-api/muse-video-2
+  - Image API Reference: https://beatapi.io/docs/api-reference/image-api/muse-image-2
   - Pricing: https://beatapi.io/pricing
   - Dashboard: https://beatapi.io/dashboard
 
