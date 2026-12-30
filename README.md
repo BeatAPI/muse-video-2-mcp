@@ -1,28 +1,25 @@
-<a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-mcp"><img src="./assets/readme-hero.webp" width="100%" alt="Muse Video 2 & Muse Image 2 MCP Server"></a>
-
-[**Try Muse Video 2**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-mcp) · [Prompt gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-mcp) · [API docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2)
+<a href="https://beatapi.io/muse-video-2-api"><img src="./assets/readme-hero.webp" width="100%" alt="Muse Video 2 & Muse Image 2 MCP Server"></a>
 
 [YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\
 [vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY)\
 [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)
 
-**Watch Walkthrough (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
+# Muse Video 2 and Muse Image 2 MCP server
 
-**Watch Budget & Pricing Test (YouTube):** [Muse Video 2 API Pricing: 125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [Muse Video 2 API — 125 роликов за 833,20 ₽? (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)
+Muse Video 2 is Meta's video generation model for 4–30 second 720p clips with synchronized audio and up to 10 reference images.
 
-# @beatapi/muse-video-2-mcp
+The stdio MCP server estimates costs offline and can pass a Muse Image 2 keyframe directly to Muse Video 2.
 
-[![BeatAPI/muse-video-2-mcp MCP server](https://glama.ai/mcp/servers/BeatAPI/muse-video-2-mcp/badges/score.svg)](https://glama.ai/mcp/servers/BeatAPI/muse-video-2-mcp)
+[Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [API pricing](https://beatapi.io/pricing)
+
+[![Muse Video 2 MCP server score](https://glama.ai/mcp/servers/BeatAPI/muse-video-2-mcp/badges/score.svg)](https://glama.ai/mcp/servers/BeatAPI/muse-video-2-mcp)
 [![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)
 
-Official stdio **Model Context Protocol (MCP)** server for Meta's **Muse Video 2** (`$0.01/sec`, **87.5% off / 8x cheaper** than Meta's `$0.08/sec` list rate) and **Muse Image 2** (`$0.008/image` flat) via [BeatAPI](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-mcp).
+[Muse Image 2 API](https://beatapi.io/muse-image-2-api) · [Video API reference](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Image API reference](https://beatapi.io/docs/api-reference/image-api/muse-image-2) · [Create API key](https://beatapi.io/dashboard)
 
-- **Muse Video 2 API**: [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-mcp)
-- **Muse Image 2 API**: [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=referral&utm_campaign=muse-video-2-mcp)
-- **Video API Docs**: [beatapi.io/docs/api-reference/video-api/muse-video-2](https://beatapi.io/docs/api-reference/video-api/muse-video-2)
-- **Image API Docs**: [beatapi.io/docs/api-reference/image-api/muse-image-2](https://beatapi.io/docs/api-reference/image-api/muse-image-2)
-- **Live Pricing**: [beatapi.io/pricing](https://beatapi.io/pricing)
-- **Create API Key**: [beatapi.io/dashboard](https://beatapi.io/dashboard)
+**Watch Walkthrough (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
+
+**Watch Budget & Pricing Test (YouTube):** [Muse Video 2 API Pricing: 125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [Muse Video 2 API · 125 роликов за 833,20 ₽? (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)
 
 ## Pricing at a Glance
 
@@ -67,9 +64,9 @@ claude mcp add muse-video-2 \
 | `muse_task_get` | Yes | Polls `GET /v1/tasks/{task_id}` for `queued`, `processing`, `succeeded`, or `failed` status. |
 | `muse_task_cancel` | Yes | Cancels a queued task via `POST /v1/tasks/{task_id}/cancel` to refund reserved credits. |
 
-## Strict Zero-400 Parameter Boundaries
+## Request validation
 
-BeatAPI validates every field before charging and returns `400 bad_request` (zero charge) if an unsupported field is sent. This server enforces the exact gateway contract locally:
+BeatAPI validates every field before charging and returns `400 bad_request` (zero charge) if an unsupported field is sent. The MCP server enforces the exact gateway contract locally:
 
 | Field | `muse-video-2` (`/v1/videos/tasks`) | `muse-image-2` (`/v1/images/tasks`) |
 | --- | --- | --- |
@@ -102,8 +99,18 @@ docker run -i --rm -e BEATAPI_API_KEY="$BEATAPI_API_KEY" beatapi-muse-video-2-mc
 
 [![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)
 
-- **RapidAPI Hub:** [Muse Video 2 & Muse Image 2 API on RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) — official BeatAPI access channel on RapidAPI Hub
+- **RapidAPI Hub:** [Muse Video 2 & Muse Image 2 API on RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+MIT · see [LICENSE](./LICENSE).
+
+## Companion repositories
+
+| Repository | Use |
+|---|---|
+| [muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api) | Python SDK and API examples |
+| [muse-video-2-mcp](https://github.com/BeatAPI/muse-video-2-mcp) | MCP server |
+| [n8n-nodes-muse-video-2](https://github.com/BeatAPI/n8n-nodes-muse-video-2) | n8n workflows |
+| [comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) | ComfyUI nodes |
+| [awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | Prompt gallery |
