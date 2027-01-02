@@ -3,7 +3,7 @@
   "name": "io.github.BeatAPI/muse-video-2-mcp",
   "title": "Muse Video 2 and Muse Image 2 MCP Server",
   "description": "Muse Video 2 and Muse Image 2 MCP server for cost estimates and image-to-video workflows.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://beatapi.io/muse-video-2-api",
   "repository": {
     "url": "https://github.com/BeatAPI/muse-video-2-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "@beatapi/muse-video-2-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
